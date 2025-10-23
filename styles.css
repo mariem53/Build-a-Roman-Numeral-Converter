@@ -1,0 +1,68 @@
+#number{
+    outline: none;
+    border: 2px solid black;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 25px;
+    font-size: 15px;
+}
+#convert{
+    margin-top:10px;
+    background-color: black;
+    color: white;
+}
+label{
+    font-size: 20px;
+}
+#convert:hover{
+    background-color: white;
+    color: black;
+    border: black solid 0.5px;
+}
+#result{
+    outline: none;
+    border: 2px solid black;
+}
+#result:focus{
+    outline: none;
+    border: 2px solid black;
+}
+#number:focus{
+    outline: none;
+    border: 2px solid black;
+}
+#reset{
+    margin-top:10px;
+    background-color: black;
+    color: white;
+}
+#reset:hover{
+    background-color: white;
+    color: black;
+    border: black solid 0.5px;
+}
+body{
+    background-color: rgb(204, 200, 221);
+}
+h1{
+    text-align: center;
+}
+#container{
+    text-align: center;
+    margin-top: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     
+}
+#convert-btn{
+    margin-top:10px;
+    background-color: black;
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 15px;
+}
+#convert-btn:hover{
+    background-color: white;
+    color: black;
+    border: black solid 0.5px;
+}
